@@ -24,8 +24,22 @@ body {
     display: flex;
     flex-direction: column;
     min-width: 100vh;
+    background-color: floralwhite;
 }
 
 main {
     flex: 1;
+}
+
+.cabecalho-link {
+    color: #fff;
+    text-decoration: none;
+}
+
+h1 {
+    color: #fff;
+}
+
+footer {
+    background-color: 5f7abd;
 }
